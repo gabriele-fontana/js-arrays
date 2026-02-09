@@ -10,9 +10,10 @@ const teachers = [
 
 // 1. Inverti l'ordine degli insegnanti nell'array teachers
 // e salva il risultato nella variabile reversedTeachers
+const reversedTeachers = []
 for (let index = 6; index >= 0; index--){
   console.log(teachers[index]);
-  const reversedTeachers = teachers[index];
+  reversedTeachers.push(teachers[index]);
   
 }
 
@@ -28,18 +29,19 @@ console.log(longNames);
 
 // 3. Rimuovi 'Ed' dall'array teachers
 
-teachers.splice(1,1)
+teachers.splice(teachers.indexOf('Ed'),1)
 
 // 4. Verifica se 'Fabio' è presente nell'array teachers
 // e salva il risultato nella variabile isFabioPresent
-
+let isFabioPresent = null;
 for(index = 0; index <= 5; index++)
   if (teachers[index] == 'Fabio'){
-    isFabioPresent = true
+    isFabioPresent = true;
+    break;
     }
   console.log(isFabioPresent);
 
-  // 5. Unisci tutti gli insegnanti nell'array teachers in una stringa  separata da virgole e salvala nella variabile teachersString
+// 5. Unisci tutti gli insegnanti nell'array teachers in una stringa  separata da virgole e salvala nella variabile teachersString
 const teachersString = teachers.join()
 console.log(teachersString);
 
